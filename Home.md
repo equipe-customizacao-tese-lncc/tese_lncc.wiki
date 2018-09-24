@@ -11,3 +11,14 @@ Basta procurar no arquivo `tese_lncc.tex` o comando `hypersetup`. Lá você pode
 Adicione o comando `hidelinks` para que os links não sejam destacados de maneira alguma no texto.
 
 Se quiser destacar apenas com caixas de marcação, basta mudar `colorlinks=true` para `colorlinks=false`.
+
+## Como mudar a língua principal do documento
+
+Para colocar o documento em inglês, basta alterar a ordem das línguas em
+`\documentclass[...]`,
+deixando a última língua como
+`english`,
+e mudar o comando
+`\selectlanguage{brazil}`
+para
+`\selectlanguage{english}`.
