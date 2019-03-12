@@ -15,10 +15,6 @@ Se quiser destacar apenas com caixas de marcação, basta mudar `colorlinks=true
 ## Como mudar a língua principal do documento
 
 Para colocar o documento em inglês, basta alterar a ordem das línguas em
-`\documentclass[...]`,
-deixando a última língua como
-`english`,
-e mudar o comando
-`\selectlanguage{brazil}`
-para
-`\selectlanguage{english}`.
+1. `\PassOptionsToPackage{english,main=brazil}{babel}` para `\PassOptionsToPackage{main=english}{babel}`,
+2. `\documentclass[...]`, deixando a última língua como `english`,
+3. `\selectlanguage{brazil}` para `\selectlanguage{english}`.
