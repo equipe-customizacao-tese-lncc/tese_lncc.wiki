@@ -41,13 +41,23 @@ Para colocar o documento em inglês, basta alterar a ordem das línguas em
 % ---
 % Teoremas em Ingles
 \theoremstyle{plain}
+
 \newtheorem{theorem}{Theorem}[chapter]
+
 \newtheorem{proposition}[theorem]{Proposition}
+
 \newtheorem{corollary}[theorem]{Corollary}
+
 \newtheorem{lemma}[theorem]{Lemma}
+
 \theoremstyle{definition}
+
 \newtheorem{definition}[theorem]{Definition}
+
 \newtheorem{axiom}[theorem]{Axiom}
+
 \theoremstyle{remark}
+
 \newtheorem{remark}[theorem]{Remark}
+
 % ---
