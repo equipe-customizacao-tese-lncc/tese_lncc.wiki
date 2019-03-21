@@ -67,3 +67,9 @@ Para colocar o documento em inglês, basta alterar a ordem das línguas em
 \newtheorem{remark}[theorem]{Remark}
 
 % ---
+
+## Quem quiser colocar as referências com os números entre colchetes
+
+basta comentar o pacote atual e usar:
+
+\usepackage{cite}
